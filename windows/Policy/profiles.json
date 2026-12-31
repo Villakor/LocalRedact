@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "version": "2026-11-19.4",
+  "profiles": [
+    {
+      "id": "basic-identifiers",
+      "name": "Базовые идентификаторы",
+      "description": "Обратимые метки для обычных категорий. Секреты и специальные данные карт обрабатываются необратимо и не входят в карту.",
+      "defaultAction": "identifier",
+      "overrides": {},
+      "allowRestoration": true,
+      "enforceRequired": false,
+      "referenceAudit": false
+    },
+    {
+      "id": "irreversible-copy",
+      "name": "Необратимая очистка",
+      "description": "Найденное заменяется <REMOVED>; имя держателя, срок действия и сервисный код карты очищаются до пустого значения. Карта не создается.",
+      "defaultAction": "constant",
+      "overrides": {},
+      "allowRestoration": false,
+      "enforceRequired": false,
+      "referenceAudit": false
+    },
+    {
+      "id": "strict",
+      "name": "Строгая проверка",
+      "description": "Необратимые замены. Обязательные поля нельзя исключить. Требуется ручная проверка.",
+      "defaultAction": "constant",
+      "overrides": {},
+      "allowRestoration": false,
+      "enforceRequired": true,
+      "referenceAudit": true
+    },
+    {
+      "id": "format-shape",
+      "name": "Форма и длина",
+      "description": "Синтетические значения прежней формы. Для восстановления нужна выбранная карта; требуется ручная проверка. Первый символ меняется вместе с остальными.",
+      "defaultAction": "shape",
+      "overrides": {},
+      "allowRestoration": true,
+      "enforceRequired": false,
+      "referenceAudit": false
+    },
+    {
+      "id": "format-first",
+      "name": "Форма, длина и первый символ",
+      "description": "Синтетические значения прежней формы. Для восстановления нужна выбранная карта; требуется ручная проверка. Первый символ сохраняется, что ослабляет защиту коротких значений.",
+      "defaultAction": "shapeFirst",
+      "overrides": {},
+      "allowRestoration": true,
+      "enforceRequired": false,
+      "referenceAudit": false
+    }
+  ]
+}

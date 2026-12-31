@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "version": "2026-11-19.3",
+  "common": [
+    {
+      "id": "pem-1",
+      "name": "Закрытый ключ PEM",
+      "start": "-----BEGIN PRIVATE KEY-----",
+      "end": "-----END PRIVATE KEY-----",
+      "kind": "BLOCKKEY",
+      "enabled": true
+    },
+    {
+      "id": "pem-2",
+      "name": "Закрытый ключ PEM",
+      "start": "-----BEGIN RSA PRIVATE KEY-----",
+      "end": "-----END RSA PRIVATE KEY-----",
+      "kind": "BLOCKKEY",
+      "enabled": true
+    },
+    {
+      "id": "pem-3",
+      "name": "Закрытый ключ PEM",
+      "start": "-----BEGIN EC PRIVATE KEY-----",
+      "end": "-----END EC PRIVATE KEY-----",
+      "kind": "BLOCKKEY",
+      "enabled": true
+    },
+    {
+      "id": "pem-4",
+      "name": "Закрытый ключ PEM",
+      "start": "-----BEGIN OPENSSH PRIVATE KEY-----",
+      "end": "-----END OPENSSH PRIVATE KEY-----",
+      "kind": "BLOCKKEY",
+      "enabled": true
+    },
+    {
+      "id": "pem-5",
+      "name": "Закрытый ключ PEM",
+      "start": "-----BEGIN ENCRYPTED PRIVATE KEY-----",
+      "end": "-----END ENCRYPTED PRIVATE KEY-----",
+      "kind": "BLOCKKEY",
+      "enabled": true
+    },
+    {
+      "id": "pem-6",
+      "name": "Закрытый ключ PEM",
+      "start": "-----BEGIN DSA PRIVATE KEY-----",
+      "end": "-----END DSA PRIVATE KEY-----",
+      "kind": "BLOCKKEY",
+      "enabled": true
+    },
+    {
+      "id": "confidential",
+      "name": "Явный конфиденциальный блок",
+      "start": "[CONFIDENTIAL]",
+      "end": "[/CONFIDENTIAL]",
+      "kind": "BLOCKUSER",
+      "enabled": true
+    }
+  ],
+  "templates": [
+    {
+      "id": "general",
+      "name": "Универсальный",
+      "description": "Обычные правила, закрытые ключи PEM и явные блоки [CONFIDENTIAL].",
+      "blocks": [],
+      "fields": [],
+      "paragraphs": []
+    },
+    {
+      "id": "personnel",
+      "name": "Кадровые документы",
+      "description": "Целиком скрывает отмеченные кадровые абзацы и поля, включая медицину, расследования и зарплату.",
+      "blocks": [
+        {
+          "id": "hr-case",
+          "name": "Кадровый блок",
+          "start": "[КАДРОВЫЕ ДАННЫЕ]",
+          "end": "[/КАДРОВЫЕ ДАННЫЕ]",
+          "kind": "BLOCKHR",
+          "enabled": true
+        }
+      ],
+      "fields": [
+        {
+          "name": "медицинскоезаключение",
+          "kind": "BLOCKHR"
+        },
+        {
+          "name": "medicalreport",
+          "kind": "BLOCKHR"
+        },
+        {
+          "name": "служебноерасследование",
+          "kind": "BLOCKHR"
+        },
+        {
+          "name": "internalinvestigation",
+          "kind": "BLOCKHR"
+        },
+        {
+          "name": "сведенияозарплате",
+          "kind": "BLOCKHR"
+        },
+        {
+          "name": "payrolldetails",
+          "kind": "BLOCKHR"
+        },
+        {
+          "name": "материалыаттестации",
+          "kind": "BLOCKHR"
+        },
+        {
+          "name": "employeerecord",
+          "kind": "BLOCKHR"
+        }
+      ],
+      "paragraphs": [
+        {
+          "prefix": "Медицинское заключение:",
+          "kind": "BLOCKHR"
+        },
+        {
+          "prefix": "Служебное расследование:",
+          "kind": "BLOCKHR"
+        },
+        {
+          "prefix": "Результаты аттестации:",
+          "kind": "BLOCKHR"
+        },
+        {
+          "prefix": "Сведения о заработной плате:",
+          "kind": "BLOCKHR"
+        },
+        {
+          "prefix": "Medical report:",
+          "kind": "BLOCKHR"
+        },
+        {
+          "prefix": "Internal investigation:",
+          "kind": "BLOCKHR"
+        }
+      ]
+    },
+    {
+      "id": "banking",
+      "name": "Банковские документы",
+      "description": "Целиком скрывает отмеченные сведения по операциям, выпискам, кредитным делам и условиям договоров.",
+      "blocks": [
+        {
+          "id": "bank-case",
+          "name": "Банковский блок",
+          "start": "[БАНКОВСКИЕ ДАННЫЕ]",
+          "end": "[/БАНКОВСКИЕ ДАННЫЕ]",
+          "kind": "BLOCKBANK",
+          "enabled": true
+        }
+      ],
+      "fields": [
+        {
+          "name": "банковскиеоперации",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "name": "bankoperations",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "name": "creditfile",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "name": "кредитноедело",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "name": "accountstatement",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "name": "выпискапосчету",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "name": "paymentschedule",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "name": "графикплатежей",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "name": "contractterms",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "name": "условиядоговора",
+          "kind": "BLOCKBANK"
+        }
+      ],
+      "paragraphs": [
+        {
+          "prefix": "Банковская операция:",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "prefix": "Выписка по счету:",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "prefix": "Кредитное дело:",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "prefix": "График платежей:",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "prefix": "Условия договора:",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "prefix": "Bank operation:",
+          "kind": "BLOCKBANK"
+        },
+        {
+          "prefix": "Account statement:",
+          "kind": "BLOCKBANK"
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "name": "Судебные материалы",
+      "description": "Целиком скрывает отмеченные материалы судебного или исполнительного производства.",
+      "blocks": [
+        {
+          "id": "legal-case",
+          "name": "Судебный блок",
+          "start": "[СУДЕБНЫЕ МАТЕРИАЛЫ]",
+          "end": "[/СУДЕБНЫЕ МАТЕРИАЛЫ]",
+          "kind": "BLOCKLEGAL",
+          "enabled": true
+        }
+      ],
+      "fields": [
+        {
+          "name": "судебныематериалы",
+          "kind": "BLOCKLEGAL"
+        },
+        {
+          "name": "courtmaterials",
+          "kind": "BLOCKLEGAL"
+        },
+        {
+          "name": "судебноепостановление",
+          "kind": "BLOCKLEGAL"
+        },
+        {
+          "name": "judgment",
+          "kind": "BLOCKLEGAL"
+        },
+        {
+          "name": "исполнительноепроизводствоматериалы",
+          "kind": "BLOCKLEGAL"
+        },
+        {
+          "name": "enforcementcase",
+          "kind": "BLOCKLEGAL"
+        }
+      ],
+      "paragraphs": [
+        {
+          "prefix": "Судебное постановление:",
+          "kind": "BLOCKLEGAL"
+        },
+        {
+          "prefix": "Исполнительное производство:",
+          "kind": "BLOCKLEGAL"
+        },
+        {
+          "prefix": "Постановление о наложении административного штрафа:",
+          "kind": "BLOCKLEGAL"
+        },
+        {
+          "prefix": "Court judgment:",
+          "kind": "BLOCKLEGAL"
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "name": "Технические логи",
+      "description": "Целиком скрывает отмеченные конфигурации, сетевые схемы и таблицы доступа.",
+      "blocks": [
+        {
+          "id": "tech-config",
+          "name": "Технический блок",
+          "start": "[КОНФИГУРАЦИЯ]",
+          "end": "[/КОНФИГУРАЦИЯ]",
+          "kind": "BLOCKTECH",
+          "enabled": true
+        }
+      ],
+      "fields": [
+        {
+          "name": "securityconfiguration",
+          "kind": "BLOCKTECH"
+        },
+        {
+          "name": "конфигурациясзи",
+          "kind": "BLOCKTECH"
+        },
+        {
+          "name": "networkdiagram",
+          "kind": "BLOCKTECH"
+        },
+        {
+          "name": "сетеваясхема",
+          "kind": "BLOCKTECH"
+        },
+        {
+          "name": "networkflows",
+          "kind": "BLOCKTECH"
+        },
+        {
+          "name": "таблицасетевыхпроходов",
+          "kind": "BLOCKTECH"
+        },
+        {
+          "name": "accessconfiguration",
+          "kind": "BLOCKTECH"
+        },
+        {
+          "name": "настройкидоступа",
+          "kind": "BLOCKTECH"
+        }
+      ],
+      "paragraphs": [
+        {
+          "prefix": "Конфигурация СЗИ:",
+          "kind": "BLOCKTECH"
+        },
+        {
+          "prefix": "Таблица сетевых проходов:",
+          "kind": "BLOCKTECH"
+        },
+        {
+          "prefix": "Сетевая схема:",
+          "kind": "BLOCKTECH"
+        },
+        {
+          "prefix": "Настройки доступа:",
+          "kind": "BLOCKTECH"
+        },
+        {
+          "prefix": "Security configuration:",
+          "kind": "BLOCKTECH"
+        },
+        {
+          "prefix": "Network flows:",
+          "kind": "BLOCKTECH"
+        }
+      ]
+    }
+  ]
+}

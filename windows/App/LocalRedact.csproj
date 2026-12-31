@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.0-rc.2</Version>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>LocalRedactCommunity</AssemblyName>
+    <Product>LocalRedact Community</Product>
+    <Company>LocalRedact Community</Company>
+    <AssemblyTitle>LocalRedact Community</AssemblyTitle>
+    <RootNamespace>LocalRedact</RootNamespace>
+    <ApplicationIcon>../../branding/Community.ico</ApplicationIcon>
+    <PublishSingleFile Condition="'$(RuntimeIdentifier)' == 'win-x64'">true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile Condition="'$(PublishSingleFile)' == 'true'">true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Core/LocalRedact.Core.csproj" />
+    <Content Include="$(PdfiumLibrary)" Link="pdfium.dll" CopyToPublishDirectory="PreserveNewest"
+             Condition="'$(PdfiumLibrary)' != ''" />
+  </ItemGroup>
+  <Target Name="RequirePdfAssets" BeforeTargets="PrepareForPublish" Condition="'$(RuntimeIdentifier)' == 'win-x64'">
+    <Error Condition="!Exists('$(PdfiumLibrary)')" Text="PDFium is missing. Run build.ps1 to publish LocalRedact." />
+    <Error Condition="!Exists('$(OcrArchive)')" Text="The OCR archive is missing. Run build.ps1 to publish LocalRedact." />
+  </Target>
+</Project>

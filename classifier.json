@@ -1,0 +1,836 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "code": "PERSONAL",
+      "name": "Персональные сведения",
+      "items": [
+        {
+          "id": "person.name",
+          "name": "ФИО и имена",
+          "kinds": [
+            "NAME"
+          ],
+          "fields": [
+            "fullname",
+            "firstname",
+            "lastname",
+            "middlename",
+            "patronymic",
+            "фио",
+            "имя",
+            "фамилия",
+            "отчество"
+          ]
+        },
+        {
+          "id": "birth.date",
+          "name": "Дата рождения / возраст",
+          "kinds": [
+            "DOB"
+          ],
+          "fields": [
+            "dob",
+            "dateofbirth",
+            "birthdate",
+            "датарождения",
+            "деньрождения",
+            "возраст",
+            "age",
+            "числомесяцгодрождения",
+            "годрождения",
+            "датарождениявозраст"
+          ]
+        },
+        {
+          "id": "personal.citizenship",
+          "name": "Гражданство",
+          "kinds": [
+            "CITIZEN"
+          ],
+          "fields": [
+            "citizenship",
+            "гражданство"
+          ]
+        },
+        {
+          "id": "personal.military",
+          "name": "Реквизиты воинского учета",
+          "kinds": [
+            "MILITARY"
+          ],
+          "fields": [
+            "militaryid",
+            "военныйбилет",
+            "воинскийучет"
+          ]
+        },
+        {
+          "id": "legal.proceedings",
+          "name": "Судебные / исполнительные реквизиты",
+          "kinds": [
+            "COURT"
+          ],
+          "fields": [
+            "enforcementnumber",
+            "courtcase",
+            "фссп",
+            "номерисполнительногопроизводства",
+            "исполнительноепроизводство",
+            "судебноедело",
+            "номерисполнительногопроизводствафссп"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CONTACT",
+      "name": "Контактные данные",
+      "items": [
+        {
+          "id": "contact.email",
+          "name": "Электронная почта",
+          "kinds": [
+            "EMAIL"
+          ],
+          "fields": [
+            "email",
+            "emailaddress",
+            "почта",
+            "электроннаяпочта"
+          ]
+        },
+        {
+          "id": "contact.phone",
+          "name": "Телефон",
+          "kinds": [
+            "PHONE"
+          ],
+          "fields": [
+            "phone",
+            "phonenumber",
+            "телефон",
+            "номертелефона",
+            "mobile",
+            "mobilephone"
+          ]
+        },
+        {
+          "id": "address.personal",
+          "name": "Адрес и место рождения",
+          "kinds": [
+            "ADDRESS"
+          ],
+          "fields": [
+            "address",
+            "homeaddress",
+            "legaladdress",
+            "адрес",
+            "адреспроживания",
+            "адресрегистрации",
+            "юридическийадрес",
+            "фактическийадрес",
+            "месторождения",
+            "birthplace",
+            "адресместажительства",
+            "адресместонахождения",
+            "адресрабочегоместа",
+            "адресместонахождениярабочихмест"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "IDENTITY",
+      "name": "Документы и идентификаторы",
+      "items": [
+        {
+          "id": "identity.inn",
+          "name": "ИНН",
+          "kinds": [
+            "INN"
+          ],
+          "fields": [
+            "inn",
+            "taxid",
+            "инн"
+          ]
+        },
+        {
+          "id": "identity.snils",
+          "name": "СНИЛС",
+          "kinds": [
+            "SNILS"
+          ],
+          "fields": [
+            "snils",
+            "снилс"
+          ]
+        },
+        {
+          "id": "identity.passport",
+          "name": "Серия и номер паспорта",
+          "kinds": [
+            "PASSPORT"
+          ],
+          "fields": [
+            "passport",
+            "passportnumber",
+            "паспорт",
+            "номерпаспорта"
+          ]
+        },
+        {
+          "id": "identity.foreign",
+          "name": "Иностранные налоговые идентификаторы",
+          "kinds": [
+            "TAXID"
+          ],
+          "fields": [
+            "ein",
+            "tin",
+            "ssn"
+          ]
+        },
+        {
+          "id": "identity.insurance",
+          "name": "Полис страхования / свидетельство ЗАГС",
+          "kinds": [
+            "INSURANCE"
+          ],
+          "fields": [
+            "omspolicy",
+            "insurancepolicy",
+            "полисомс",
+            "полисдмс",
+            "номерполиса",
+            "свидетельствозагс",
+            "осагополис",
+            "номерполисаомс",
+            "номерполисадмс",
+            "номерполисаосаго"
+          ]
+        },
+        {
+          "id": "identity.passport.extra",
+          "name": "Дополнительные реквизиты документа",
+          "kinds": [],
+          "fields": []
+        }
+      ]
+    },
+    {
+      "code": "FINANCIAL",
+      "name": "Финансовые данные",
+      "items": [
+        {
+          "id": "bank.account",
+          "name": "Банковский счет",
+          "kinds": [
+            "BANKACCOUNT"
+          ],
+          "fields": [
+            "bankaccount",
+            "accountnumber",
+            "рс",
+            "кс",
+            "расчетныйсчет"
+          ]
+        },
+        {
+          "id": "bank.bik",
+          "name": "БИК",
+          "kinds": [
+            "BIK"
+          ],
+          "fields": [
+            "bik",
+            "бик"
+          ]
+        },
+        {
+          "id": "bank.amount",
+          "name": "Сумма банковской операции",
+          "kinds": [
+            "AMOUNT"
+          ],
+          "fields": [
+            "loanamount",
+            "paymentamount",
+            "суммакредита",
+            "суммаплатежа"
+          ]
+        },
+        {
+          "id": "bank.rate",
+          "name": "Процентная ставка",
+          "kinds": [
+            "RATE"
+          ],
+          "fields": [
+            "interestrate",
+            "процентнаяставка"
+          ]
+        },
+        {
+          "id": "bank.operation",
+          "name": "Реквизиты операции",
+          "kinds": [],
+          "fields": []
+        },
+        {
+          "id": "personal.income",
+          "name": "Доход / заработная плата",
+          "kinds": [
+            "INCOME"
+          ],
+          "fields": [
+            "salary",
+            "income",
+            "зарплата",
+            "оклад",
+            "доход"
+          ]
+        },
+        {
+          "id": "contract.number",
+          "name": "Номер договора",
+          "kinds": [
+            "CONTRACT"
+          ],
+          "fields": [
+            "contractnumber",
+            "номердоговора"
+          ]
+        },
+        {
+          "id": "fragment.banking",
+          "name": "Банковский конфиденциальный фрагмент",
+          "kinds": [
+            "BLOCKBANK"
+          ],
+          "fields": []
+        }
+      ]
+    },
+    {
+      "code": "PAYMENT",
+      "name": "Платёжные карты",
+      "items": [
+        {
+          "id": "payment.pan",
+          "name": "Номер платежной карты",
+          "kinds": [
+            "CARD"
+          ],
+          "fields": [
+            "card",
+            "cardnumber",
+            "pan",
+            "номеркарты"
+          ]
+        },
+        {
+          "id": "payment.cvv",
+          "name": "CAV2 / CVC2 / CVV2 / CID",
+          "kinds": [
+            "CVV"
+          ],
+          "fields": [
+            "cvv",
+            "cvv2",
+            "cvc",
+            "cvc2",
+            "cav2",
+            "cid"
+          ]
+        },
+        {
+          "id": "payment.pin",
+          "name": "PIN / PIN-блок",
+          "kinds": [
+            "PIN"
+          ],
+          "fields": [
+            "pin",
+            "pinblock",
+            "пин",
+            "пинблок",
+            "pinблок"
+          ]
+        },
+        {
+          "id": "payment.holder",
+          "name": "Имя держателя карты",
+          "kinds": [
+            "HOLDER"
+          ],
+          "fields": [
+            "cardholder",
+            "имядержателякарты",
+            "имядержателя",
+            "holdername",
+            "имявладельцакарты"
+          ]
+        },
+        {
+          "id": "payment.expiry",
+          "name": "Срок действия карты",
+          "kinds": [
+            "EXPIRY"
+          ],
+          "fields": [
+            "expiry",
+            "expirydate",
+            "cardexpiry",
+            "срокдействиякарты",
+            "датаистечениясрокадействиякарты",
+            "expirationdate",
+            "validthru"
+          ]
+        },
+        {
+          "id": "payment.service",
+          "name": "Сервисный код карты",
+          "kinds": [
+            "SERVICE"
+          ],
+          "fields": [
+            "servicecode",
+            "сервисныйкод"
+          ]
+        },
+        {
+          "id": "payment.track",
+          "name": "Данные дорожки карты",
+          "kinds": [
+            "TRACK"
+          ],
+          "fields": [
+            "track1",
+            "track2",
+            "magstripe",
+            "данныедорожки"
+          ]
+        },
+        {
+          "id": "payment.keyword",
+          "name": "Кодовое слово карты",
+          "kinds": [
+            "KEYWORD"
+          ],
+          "fields": [
+            "кодовоеслово",
+            "cardkeyword"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NETWORK",
+      "name": "Сети и устройства",
+      "items": [
+        {
+          "id": "network.ip",
+          "name": "IP-адрес",
+          "kinds": [
+            "IP"
+          ],
+          "fields": [
+            "ip",
+            "ipaddress"
+          ]
+        },
+        {
+          "id": "network.mac",
+          "name": "MAC-адрес",
+          "kinds": [
+            "MAC"
+          ],
+          "fields": [
+            "mac",
+            "macaddress"
+          ]
+        },
+        {
+          "id": "network.domain",
+          "name": "Домен",
+          "kinds": [
+            "DOMAIN"
+          ],
+          "fields": [
+            "domain"
+          ]
+        },
+        {
+          "id": "network.url",
+          "name": "URL-адрес",
+          "kinds": [
+            "URL"
+          ],
+          "fields": []
+        },
+        {
+          "id": "network.host",
+          "name": "Имя хоста или сервера",
+          "kinds": [
+            "HOST"
+          ],
+          "fields": [
+            "hostname",
+            "host",
+            "server"
+          ]
+        },
+        {
+          "id": "network.port",
+          "name": "Сетевой порт",
+          "kinds": [
+            "PORT"
+          ],
+          "fields": [
+            "port",
+            "порт"
+          ]
+        },
+        {
+          "id": "network.database",
+          "name": "Название базы данных",
+          "kinds": [
+            "DB"
+          ],
+          "fields": [
+            "database",
+            "dbname",
+            "названиебд",
+            "базаданных"
+          ]
+        },
+        {
+          "id": "technical.device",
+          "name": "Идентификатор устройства / системы",
+          "kinds": [
+            "DEVICE"
+          ],
+          "fields": [
+            "deviceid",
+            "systemid",
+            "идентификаторустройства",
+            "идентификаторсистемы",
+            "идентификаторсистем"
+          ]
+        },
+        {
+          "id": "technical.useragent",
+          "name": "User-Agent",
+          "kinds": [
+            "USERAGENT"
+          ],
+          "fields": [
+            "useragent"
+          ]
+        },
+        {
+          "id": "fragment.technical",
+          "name": "Технический конфиденциальный фрагмент",
+          "kinds": [
+            "BLOCKTECH"
+          ],
+          "fields": []
+        }
+      ]
+    },
+    {
+      "code": "AUTHENTICATION",
+      "name": "Данные доступа",
+      "items": [
+        {
+          "id": "authentication.token",
+          "name": "Токен",
+          "kinds": [
+            "TOKEN"
+          ],
+          "fields": [
+            "token",
+            "accesstoken",
+            "refreshtoken",
+            "apikey",
+            "токен",
+            "ключapi",
+            "xapikey",
+            "xauthtoken",
+            "authtoken",
+            "apiaccesskey",
+            "bearertoken"
+          ]
+        },
+        {
+          "id": "authentication.secret",
+          "name": "Пароль или секрет",
+          "kinds": [
+            "SECRET"
+          ],
+          "fields": [
+            "password",
+            "passwd",
+            "secret",
+            "pwd",
+            "пароль",
+            "секрет",
+            "authorization",
+            "proxyauthorization",
+            "privatekey",
+            "парольпользователя"
+          ]
+        },
+        {
+          "id": "authentication.account",
+          "name": "Учетная запись",
+          "kinds": [
+            "LOGIN"
+          ],
+          "fields": [
+            "username",
+            "user",
+            "login",
+            "tenant",
+            "tenantid",
+            "accountid",
+            "clientid"
+          ]
+        },
+        {
+          "id": "authentication.cookie",
+          "name": "Cookie / Set-Cookie",
+          "kinds": [
+            "COOKIE"
+          ],
+          "fields": [
+            "cookie",
+            "setcookie",
+            "cookies"
+          ]
+        },
+        {
+          "id": "technical.session",
+          "name": "Идентификатор сессии",
+          "kinds": [
+            "SESSION"
+          ],
+          "fields": [
+            "sessionid",
+            "идентификаторсессии"
+          ]
+        },
+        {
+          "id": "authentication.other",
+          "name": "Параметры сеанса",
+          "kinds": [],
+          "fields": []
+        },
+        {
+          "id": "fragment.key",
+          "name": "Блок закрытого ключа",
+          "kinds": [
+            "BLOCKKEY"
+          ],
+          "fields": []
+        }
+      ]
+    },
+    {
+      "code": "ORGANIZATION",
+      "name": "Организации",
+      "items": [
+        {
+          "id": "organization.name",
+          "name": "Название организации",
+          "kinds": [
+            "ORG"
+          ],
+          "fields": [
+            "organization",
+            "company",
+            "companyname",
+            "организация",
+            "названиеорганизации"
+          ]
+        },
+        {
+          "id": "organization.ogrn",
+          "name": "ОГРН / ОГРНИП",
+          "kinds": [
+            "OGRN"
+          ],
+          "fields": [
+            "ogrn",
+            "ogrnip",
+            "огрн",
+            "огрнип"
+          ]
+        },
+        {
+          "id": "organization.kpp",
+          "name": "КПП",
+          "kinds": [
+            "KPP"
+          ],
+          "fields": [
+            "kpp",
+            "кпп"
+          ]
+        },
+        {
+          "id": "organization.okpo",
+          "name": "ОКПО",
+          "kinds": [
+            "OKPO"
+          ],
+          "fields": [
+            "okpo",
+            "окпо"
+          ]
+        },
+        {
+          "id": "organization.swift",
+          "name": "SWIFT",
+          "kinds": [
+            "SWIFT"
+          ],
+          "fields": [
+            "swift",
+            "swiftbic",
+            "swiftcode"
+          ]
+        },
+        {
+          "id": "organization.lei",
+          "name": "LEI",
+          "kinds": [
+            "LEI"
+          ],
+          "fields": [
+            "lei"
+          ]
+        },
+        {
+          "id": "organization.giin",
+          "name": "GIIN",
+          "kinds": [
+            "GIIN"
+          ],
+          "fields": [
+            "giin"
+          ]
+        },
+        {
+          "id": "organization.identifiers",
+          "name": "Коды организации",
+          "kinds": [],
+          "fields": []
+        }
+      ]
+    },
+    {
+      "code": "MEDICAL",
+      "name": "Медицинские сведения",
+      "items": [
+        {
+          "id": "medical.health",
+          "name": "Медицинские сведения",
+          "kinds": [
+            "MEDICAL"
+          ],
+          "fields": [
+            "диагноз",
+            "diagnosis",
+            "кодмкб",
+            "icdcode",
+            "группакрови",
+            "bloodtype"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "EMPLOYMENT",
+      "name": "Работа и образование",
+      "items": [
+        {
+          "id": "personal.work",
+          "name": "Должность / трудовая деятельность",
+          "kinds": [
+            "JOB"
+          ],
+          "fields": [
+            "position",
+            "profession",
+            "employer",
+            "должность",
+            "профессия",
+            "местоработы"
+          ]
+        },
+        {
+          "id": "personal.education",
+          "name": "Образование / квалификация",
+          "kinds": [
+            "EDUCATION"
+          ],
+          "fields": [
+            "education",
+            "qualification",
+            "образование",
+            "ученаястепень"
+          ]
+        },
+        {
+          "id": "fragment.hr",
+          "name": "Кадровый конфиденциальный фрагмент",
+          "kinds": [
+            "BLOCKHR"
+          ],
+          "fields": []
+        }
+      ]
+    },
+    {
+      "code": "CUSTOM",
+      "name": "Пользовательские и прочие данные",
+      "items": [
+        {
+          "id": "custom.value",
+          "name": "Пользовательское значение",
+          "kinds": [
+            "CUSTOM"
+          ],
+          "fields": []
+        },
+        {
+          "id": "sensitive.value",
+          "name": "Чувствительное поле",
+          "kinds": [
+            "VALUE"
+          ],
+          "fields": []
+        },
+        {
+          "id": "fragment.custom",
+          "name": "Конфиденциальный фрагмент пользователя",
+          "kinds": [
+            "BLOCKUSER"
+          ],
+          "fields": []
+        },
+        {
+          "id": "fragment.legal",
+          "name": "Судебный конфиденциальный фрагмент",
+          "kinds": [
+            "BLOCKLEGAL"
+          ],
+          "fields": []
+        }
+      ]
+    }
+  ]
+}

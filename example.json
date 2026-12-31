@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "organizations": [
+    { "key": "sample", "names": ["МаякТест", "Маяк.Тест"], "qualified": ["МТ"] }
+  ]
+}

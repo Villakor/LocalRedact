@@ -1,0 +1,2386 @@
+{
+  "schemaVersion": 1,
+  "version": "community-2",
+  "source": "Встроенные правила LocalRedact Community",
+  "sourceStatus": "draft",
+  "coverageMeaning": "rule — есть специализированное правило; partial — покрыта часть строки; manual — нет автоматического покрытия. Ни один статус не является гарантией распознавания всех вариантов.",
+  "requirements": [
+    {
+      "id": "person.name",
+      "section": "Правила обработки",
+      "sourceRow": 1,
+      "name": "ФИО и имена",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "contact.email",
+      "section": "Правила обработки",
+      "sourceRow": 2,
+      "name": "Электронная почта",
+      "confidentiality": [],
+      "obligation": "required",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "contact.phone",
+      "section": "Правила обработки",
+      "sourceRow": 3,
+      "name": "Телефон",
+      "confidentiality": [],
+      "obligation": "required",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "identity.inn",
+      "section": "Правила обработки",
+      "sourceRow": 4,
+      "name": "ИНН",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "identity.snils",
+      "section": "Правила обработки",
+      "sourceRow": 5,
+      "name": "СНИЛС",
+      "confidentiality": [],
+      "obligation": "required",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "identity.passport",
+      "section": "Правила обработки",
+      "sourceRow": 6,
+      "name": "Серия и номер паспорта",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "payment.pan",
+      "section": "Правила обработки",
+      "sourceRow": 7,
+      "name": "Номер платежной карты",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "bank.account",
+      "section": "Правила обработки",
+      "sourceRow": 8,
+      "name": "Банковский счет",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "network.ip",
+      "section": "Правила обработки",
+      "sourceRow": 9,
+      "name": "IP-адрес",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "network.mac",
+      "section": "Правила обработки",
+      "sourceRow": 10,
+      "name": "MAC-адрес",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "network.url",
+      "section": "Правила обработки",
+      "sourceRow": 11,
+      "name": "URL-адрес",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "network.domain",
+      "section": "Правила обработки",
+      "sourceRow": 12,
+      "name": "Домен",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "organization.name",
+      "section": "Правила обработки",
+      "sourceRow": 13,
+      "name": "Название организации",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "authentication.token",
+      "section": "Правила обработки",
+      "sourceRow": 14,
+      "name": "Токен",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "constant"
+      ]
+    },
+    {
+      "id": "authentication.secret",
+      "section": "Правила обработки",
+      "sourceRow": 15,
+      "name": "Пароль или секрет",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "constant"
+      ]
+    },
+    {
+      "id": "authentication.account",
+      "section": "Правила обработки",
+      "sourceRow": 16,
+      "name": "Учетная запись",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "network.host",
+      "section": "Правила обработки",
+      "sourceRow": 17,
+      "name": "Имя хоста или сервера",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "contract.number",
+      "section": "Правила обработки",
+      "sourceRow": 18,
+      "name": "Номер договора",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "custom.value",
+      "section": "Правила обработки",
+      "sourceRow": 19,
+      "name": "Пользовательское значение",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "sensitive.value",
+      "section": "Правила обработки",
+      "sourceRow": 20,
+      "name": "Чувствительное поле",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "birth.date",
+      "section": "Правила обработки",
+      "sourceRow": 21,
+      "name": "Дата рождения / возраст",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "address.personal",
+      "section": "Правила обработки",
+      "sourceRow": 22,
+      "name": "Адрес и место рождения",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "identity.insurance",
+      "section": "Правила обработки",
+      "sourceRow": 23,
+      "name": "Полис страхования / свидетельство ЗАГС",
+      "confidentiality": [],
+      "obligation": "required",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "legal.proceedings",
+      "section": "Правила обработки",
+      "sourceRow": 24,
+      "name": "Судебные / исполнительные реквизиты",
+      "confidentiality": [],
+      "obligation": "required",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "personal.citizenship",
+      "section": "Правила обработки",
+      "sourceRow": 25,
+      "name": "Гражданство",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "personal.military",
+      "section": "Правила обработки",
+      "sourceRow": 26,
+      "name": "Реквизиты воинского учета",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "personal.income",
+      "section": "Правила обработки",
+      "sourceRow": 27,
+      "name": "Доход / заработная плата",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "personal.work",
+      "section": "Правила обработки",
+      "sourceRow": 28,
+      "name": "Должность / трудовая деятельность",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "personal.education",
+      "section": "Правила обработки",
+      "sourceRow": 29,
+      "name": "Образование / квалификация",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "organization.ogrn",
+      "section": "Правила обработки",
+      "sourceRow": 30,
+      "name": "ОГРН / ОГРНИП",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "organization.kpp",
+      "section": "Правила обработки",
+      "sourceRow": 31,
+      "name": "КПП",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "organization.okpo",
+      "section": "Правила обработки",
+      "sourceRow": 32,
+      "name": "ОКПО",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "organization.swift",
+      "section": "Правила обработки",
+      "sourceRow": 33,
+      "name": "SWIFT",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "organization.lei",
+      "section": "Правила обработки",
+      "sourceRow": 34,
+      "name": "LEI",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "organization.giin",
+      "section": "Правила обработки",
+      "sourceRow": 35,
+      "name": "GIIN",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "identity.foreign",
+      "section": "Правила обработки",
+      "sourceRow": 36,
+      "name": "Иностранные налоговые идентификаторы",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "bank.bik",
+      "section": "Правила обработки",
+      "sourceRow": 37,
+      "name": "БИК",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "bank.amount",
+      "section": "Правила обработки",
+      "sourceRow": 38,
+      "name": "Сумма банковской операции",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "bank.rate",
+      "section": "Правила обработки",
+      "sourceRow": 39,
+      "name": "Процентная ставка",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "network.port",
+      "section": "Правила обработки",
+      "sourceRow": 40,
+      "name": "Сетевой порт",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "network.database",
+      "section": "Правила обработки",
+      "sourceRow": 41,
+      "name": "Название базы данных",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "technical.session",
+      "section": "Правила обработки",
+      "sourceRow": 42,
+      "name": "Идентификатор сессии",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "technical.device",
+      "section": "Правила обработки",
+      "sourceRow": 43,
+      "name": "Идентификатор устройства / системы",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "technical.useragent",
+      "section": "Правила обработки",
+      "sourceRow": 44,
+      "name": "User-Agent",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "authentication.cookie",
+      "section": "Правила обработки",
+      "sourceRow": 45,
+      "name": "Cookie / Set-Cookie",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "constant"
+      ]
+    },
+    {
+      "id": "payment.cvv",
+      "section": "Правила обработки",
+      "sourceRow": 46,
+      "name": "CAV2 / CVC2 / CVV2 / CID",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "constant"
+      ]
+    },
+    {
+      "id": "payment.pin",
+      "section": "Правила обработки",
+      "sourceRow": 47,
+      "name": "PIN / PIN-блок",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "constant"
+      ]
+    },
+    {
+      "id": "payment.holder",
+      "section": "Правила обработки",
+      "sourceRow": 48,
+      "name": "Имя держателя карты",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "zero"
+      ]
+    },
+    {
+      "id": "payment.expiry",
+      "section": "Правила обработки",
+      "sourceRow": 49,
+      "name": "Срок действия карты",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "zero"
+      ]
+    },
+    {
+      "id": "payment.service",
+      "section": "Правила обработки",
+      "sourceRow": 50,
+      "name": "Сервисный код карты",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "zero"
+      ]
+    },
+    {
+      "id": "payment.track",
+      "section": "Правила обработки",
+      "sourceRow": 51,
+      "name": "Данные дорожки карты",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "constant"
+      ]
+    },
+    {
+      "id": "payment.keyword",
+      "section": "Правила обработки",
+      "sourceRow": 52,
+      "name": "Кодовое слово карты",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "constant"
+      ]
+    },
+    {
+      "id": "fragment.key",
+      "section": "Правила обработки",
+      "sourceRow": 53,
+      "name": "Блок закрытого ключа",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "constant"
+      ]
+    },
+    {
+      "id": "fragment.custom",
+      "section": "Правила обработки",
+      "sourceRow": 54,
+      "name": "Конфиденциальный фрагмент пользователя",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "constant"
+      ]
+    },
+    {
+      "id": "fragment.hr",
+      "section": "Правила обработки",
+      "sourceRow": 55,
+      "name": "Кадровый конфиденциальный фрагмент",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "constant"
+      ]
+    },
+    {
+      "id": "fragment.banking",
+      "section": "Правила обработки",
+      "sourceRow": 56,
+      "name": "Банковский конфиденциальный фрагмент",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "constant"
+      ]
+    },
+    {
+      "id": "fragment.legal",
+      "section": "Правила обработки",
+      "sourceRow": 57,
+      "name": "Судебный конфиденциальный фрагмент",
+      "confidentiality": [],
+      "obligation": "required",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "constant"
+      ]
+    },
+    {
+      "id": "fragment.technical",
+      "section": "Правила обработки",
+      "sourceRow": 58,
+      "name": "Технический конфиденциальный фрагмент",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": [
+        "constant"
+      ]
+    },
+    {
+      "id": "identity.passport.extra",
+      "section": "Правила обработки",
+      "sourceRow": 59,
+      "name": "Дополнительные реквизиты документа",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "manual",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "authentication.other",
+      "section": "Правила обработки",
+      "sourceRow": 60,
+      "name": "Параметры сеанса",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "manual",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "organization.identifiers",
+      "section": "Правила обработки",
+      "sourceRow": 61,
+      "name": "Коды организации",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "manual",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "bank.operation",
+      "section": "Правила обработки",
+      "sourceRow": 62,
+      "name": "Реквизиты операции",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "manual",
+      "note": "Проверяйте результат вручную.",
+      "allowedActions": []
+    },
+    {
+      "id": "medical.health",
+      "section": "Правила обработки",
+      "sourceRow": 63,
+      "name": "Медицинские сведения",
+      "confidentiality": [],
+      "obligation": "unspecified",
+      "coverage": "partial",
+      "note": "Только явные подписи и поля. Проверьте свободный текст вручную.",
+      "allowedActions": []
+    }
+  ],
+  "categories": [
+    {
+      "id": "person.name",
+      "name": "ФИО и имена",
+      "kinds": [
+        "NAME"
+      ],
+      "requirements": [
+        "person.name"
+      ],
+      "fieldAliases": [
+        "fullname",
+        "firstname",
+        "lastname",
+        "middlename",
+        "patronymic",
+        "фио",
+        "имя",
+        "фамилия",
+        "отчество"
+      ]
+    },
+    {
+      "id": "contact.email",
+      "name": "Электронная почта",
+      "kinds": [
+        "EMAIL"
+      ],
+      "requirements": [
+        "contact.email"
+      ],
+      "fieldAliases": [
+        "email",
+        "emailaddress",
+        "почта",
+        "электроннаяпочта"
+      ]
+    },
+    {
+      "id": "contact.phone",
+      "name": "Телефон",
+      "kinds": [
+        "PHONE"
+      ],
+      "requirements": [
+        "contact.phone"
+      ],
+      "fieldAliases": [
+        "phone",
+        "phonenumber",
+        "телефон",
+        "номертелефона",
+        "mobile",
+        "mobilephone"
+      ]
+    },
+    {
+      "id": "identity.inn",
+      "name": "ИНН",
+      "kinds": [
+        "INN"
+      ],
+      "requirements": [
+        "identity.inn"
+      ],
+      "fieldAliases": [
+        "inn",
+        "taxid",
+        "инн"
+      ]
+    },
+    {
+      "id": "identity.snils",
+      "name": "СНИЛС",
+      "kinds": [
+        "SNILS"
+      ],
+      "requirements": [
+        "identity.snils"
+      ],
+      "fieldAliases": [
+        "snils",
+        "снилс"
+      ]
+    },
+    {
+      "id": "identity.passport",
+      "name": "Серия и номер паспорта",
+      "kinds": [
+        "PASSPORT"
+      ],
+      "requirements": [
+        "identity.passport"
+      ],
+      "fieldAliases": [
+        "passport",
+        "passportnumber",
+        "паспорт",
+        "номерпаспорта"
+      ]
+    },
+    {
+      "id": "payment.pan",
+      "name": "Номер платежной карты",
+      "kinds": [
+        "CARD"
+      ],
+      "requirements": [
+        "payment.pan"
+      ],
+      "fieldAliases": [
+        "card",
+        "cardnumber",
+        "pan",
+        "номеркарты"
+      ]
+    },
+    {
+      "id": "bank.account",
+      "name": "Банковский счет",
+      "kinds": [
+        "BANKACCOUNT"
+      ],
+      "requirements": [
+        "bank.account"
+      ],
+      "fieldAliases": [
+        "bankaccount",
+        "accountnumber",
+        "рс",
+        "кс",
+        "расчетныйсчет"
+      ]
+    },
+    {
+      "id": "network.ip",
+      "name": "IP-адрес",
+      "kinds": [
+        "IP"
+      ],
+      "requirements": [
+        "network.ip"
+      ],
+      "fieldAliases": [
+        "ip",
+        "ipaddress"
+      ]
+    },
+    {
+      "id": "network.mac",
+      "name": "MAC-адрес",
+      "kinds": [
+        "MAC"
+      ],
+      "requirements": [
+        "network.mac"
+      ],
+      "fieldAliases": [
+        "mac",
+        "macaddress"
+      ]
+    },
+    {
+      "id": "network.url",
+      "name": "URL-адрес",
+      "kinds": [
+        "URL"
+      ],
+      "requirements": [
+        "network.url"
+      ],
+      "fieldAliases": []
+    },
+    {
+      "id": "network.domain",
+      "name": "Домен",
+      "kinds": [
+        "DOMAIN"
+      ],
+      "requirements": [
+        "network.domain"
+      ],
+      "fieldAliases": [
+        "domain"
+      ]
+    },
+    {
+      "id": "organization.name",
+      "name": "Название организации",
+      "kinds": [
+        "ORG"
+      ],
+      "requirements": [
+        "organization.name"
+      ],
+      "fieldAliases": [
+        "organization",
+        "company",
+        "companyname",
+        "организация",
+        "названиеорганизации"
+      ]
+    },
+    {
+      "id": "authentication.token",
+      "name": "Токен",
+      "kinds": [
+        "TOKEN"
+      ],
+      "requirements": [
+        "authentication.token"
+      ],
+      "fieldAliases": [
+        "token",
+        "accesstoken",
+        "refreshtoken",
+        "apikey",
+        "токен",
+        "ключapi",
+        "xapikey",
+        "xauthtoken",
+        "authtoken",
+        "apiaccesskey",
+        "bearertoken"
+      ],
+      "protection": "irreversible"
+    },
+    {
+      "id": "authentication.secret",
+      "name": "Пароль или секрет",
+      "kinds": [
+        "SECRET"
+      ],
+      "requirements": [
+        "authentication.secret"
+      ],
+      "fieldAliases": [
+        "password",
+        "passwd",
+        "secret",
+        "pwd",
+        "пароль",
+        "секрет",
+        "authorization",
+        "proxyauthorization",
+        "privatekey",
+        "парольпользователя"
+      ],
+      "protection": "irreversible"
+    },
+    {
+      "id": "authentication.account",
+      "name": "Учетная запись",
+      "kinds": [],
+      "requirements": [
+        "authentication.account"
+      ],
+      "fieldAliases": [
+        "username",
+        "user",
+        "login",
+        "tenant",
+        "tenantid",
+        "accountid",
+        "clientid"
+      ]
+    },
+    {
+      "id": "network.host",
+      "name": "Имя хоста или сервера",
+      "kinds": [
+        "HOST"
+      ],
+      "requirements": [
+        "network.host"
+      ],
+      "fieldAliases": [
+        "hostname",
+        "host",
+        "server"
+      ]
+    },
+    {
+      "id": "contract.number",
+      "name": "Номер договора",
+      "kinds": [
+        "CONTRACT"
+      ],
+      "requirements": [
+        "contract.number"
+      ],
+      "fieldAliases": [
+        "contractnumber",
+        "номердоговора"
+      ]
+    },
+    {
+      "id": "custom.value",
+      "name": "Пользовательское значение",
+      "kinds": [
+        "CUSTOM"
+      ],
+      "requirements": [
+        "custom.value"
+      ],
+      "fieldAliases": []
+    },
+    {
+      "id": "sensitive.value",
+      "name": "Чувствительное поле",
+      "kinds": [
+        "VALUE"
+      ],
+      "requirements": [
+        "sensitive.value"
+      ],
+      "fieldAliases": []
+    },
+    {
+      "id": "birth.date",
+      "name": "Дата рождения / возраст",
+      "kinds": [
+        "DOB"
+      ],
+      "requirements": [
+        "birth.date"
+      ],
+      "fieldAliases": [
+        "dob",
+        "dateofbirth",
+        "birthdate",
+        "датарождения",
+        "деньрождения",
+        "возраст",
+        "age",
+        "числомесяцгодрождения",
+        "годрождения",
+        "датарождениявозраст"
+      ]
+    },
+    {
+      "id": "address.personal",
+      "name": "Адрес и место рождения",
+      "kinds": [
+        "ADDRESS"
+      ],
+      "requirements": [
+        "address.personal"
+      ],
+      "fieldAliases": [
+        "address",
+        "homeaddress",
+        "legaladdress",
+        "адрес",
+        "адреспроживания",
+        "адресрегистрации",
+        "юридическийадрес",
+        "фактическийадрес",
+        "месторождения",
+        "birthplace",
+        "адресместажительства",
+        "адресместонахождения",
+        "адресрабочегоместа",
+        "адресместонахождениярабочихмест"
+      ]
+    },
+    {
+      "id": "identity.insurance",
+      "name": "Полис страхования / свидетельство ЗАГС",
+      "kinds": [
+        "INSURANCE"
+      ],
+      "requirements": [
+        "identity.insurance"
+      ],
+      "fieldAliases": [
+        "omspolicy",
+        "insurancepolicy",
+        "полисомс",
+        "полисдмс",
+        "номерполиса",
+        "свидетельствозагс",
+        "осагополис",
+        "номерполисаомс",
+        "номерполисадмс",
+        "номерполисаосаго"
+      ]
+    },
+    {
+      "id": "legal.proceedings",
+      "name": "Судебные / исполнительные реквизиты",
+      "kinds": [
+        "COURT"
+      ],
+      "requirements": [
+        "legal.proceedings"
+      ],
+      "fieldAliases": [
+        "enforcementnumber",
+        "courtcase",
+        "фссп",
+        "номерисполнительногопроизводства",
+        "исполнительноепроизводство",
+        "судебноедело",
+        "номерисполнительногопроизводствафссп"
+      ]
+    },
+    {
+      "id": "personal.citizenship",
+      "name": "Гражданство",
+      "kinds": [
+        "CITIZEN"
+      ],
+      "requirements": [
+        "personal.citizenship"
+      ],
+      "fieldAliases": [
+        "citizenship",
+        "гражданство"
+      ]
+    },
+    {
+      "id": "personal.military",
+      "name": "Реквизиты воинского учета",
+      "kinds": [
+        "MILITARY"
+      ],
+      "requirements": [
+        "personal.military"
+      ],
+      "fieldAliases": [
+        "militaryid",
+        "военныйбилет",
+        "воинскийучет"
+      ]
+    },
+    {
+      "id": "personal.income",
+      "name": "Доход / заработная плата",
+      "kinds": [
+        "INCOME"
+      ],
+      "requirements": [
+        "personal.income"
+      ],
+      "fieldAliases": [
+        "salary",
+        "income",
+        "зарплата",
+        "оклад",
+        "доход"
+      ]
+    },
+    {
+      "id": "personal.work",
+      "name": "Должность / трудовая деятельность",
+      "kinds": [
+        "JOB"
+      ],
+      "requirements": [
+        "personal.work"
+      ],
+      "fieldAliases": [
+        "position",
+        "profession",
+        "employer",
+        "должность",
+        "профессия",
+        "местоработы"
+      ]
+    },
+    {
+      "id": "personal.education",
+      "name": "Образование / квалификация",
+      "kinds": [
+        "EDUCATION"
+      ],
+      "requirements": [
+        "personal.education"
+      ],
+      "fieldAliases": [
+        "education",
+        "qualification",
+        "образование",
+        "ученаястепень"
+      ]
+    },
+    {
+      "id": "organization.ogrn",
+      "name": "ОГРН / ОГРНИП",
+      "kinds": [
+        "OGRN"
+      ],
+      "requirements": [
+        "organization.ogrn"
+      ],
+      "fieldAliases": [
+        "ogrn",
+        "ogrnip",
+        "огрн",
+        "огрнип"
+      ]
+    },
+    {
+      "id": "organization.kpp",
+      "name": "КПП",
+      "kinds": [
+        "KPP"
+      ],
+      "requirements": [
+        "organization.kpp"
+      ],
+      "fieldAliases": [
+        "kpp",
+        "кпп"
+      ]
+    },
+    {
+      "id": "organization.okpo",
+      "name": "ОКПО",
+      "kinds": [
+        "OKPO"
+      ],
+      "requirements": [
+        "organization.okpo"
+      ],
+      "fieldAliases": [
+        "okpo",
+        "окпо"
+      ]
+    },
+    {
+      "id": "organization.swift",
+      "name": "SWIFT",
+      "kinds": [
+        "SWIFT"
+      ],
+      "requirements": [
+        "organization.swift"
+      ],
+      "fieldAliases": [
+        "swift",
+        "swiftbic",
+        "swiftcode"
+      ]
+    },
+    {
+      "id": "organization.lei",
+      "name": "LEI",
+      "kinds": [
+        "LEI"
+      ],
+      "requirements": [
+        "organization.lei"
+      ],
+      "fieldAliases": [
+        "lei"
+      ]
+    },
+    {
+      "id": "organization.giin",
+      "name": "GIIN",
+      "kinds": [
+        "GIIN"
+      ],
+      "requirements": [
+        "organization.giin"
+      ],
+      "fieldAliases": [
+        "giin"
+      ]
+    },
+    {
+      "id": "identity.foreign",
+      "name": "Иностранные налоговые идентификаторы",
+      "kinds": [
+        "TAXID"
+      ],
+      "requirements": [
+        "identity.foreign"
+      ],
+      "fieldAliases": [
+        "ein",
+        "tin",
+        "ssn"
+      ]
+    },
+    {
+      "id": "bank.bik",
+      "name": "БИК",
+      "kinds": [
+        "BIK"
+      ],
+      "requirements": [
+        "bank.bik"
+      ],
+      "fieldAliases": [
+        "bik",
+        "бик"
+      ]
+    },
+    {
+      "id": "bank.amount",
+      "name": "Сумма банковской операции",
+      "kinds": [
+        "AMOUNT"
+      ],
+      "requirements": [
+        "bank.amount"
+      ],
+      "fieldAliases": [
+        "loanamount",
+        "paymentamount",
+        "суммакредита",
+        "суммаплатежа"
+      ]
+    },
+    {
+      "id": "bank.rate",
+      "name": "Процентная ставка",
+      "kinds": [
+        "RATE"
+      ],
+      "requirements": [
+        "bank.rate"
+      ],
+      "fieldAliases": [
+        "interestrate",
+        "процентнаяставка"
+      ]
+    },
+    {
+      "id": "network.port",
+      "name": "Сетевой порт",
+      "kinds": [
+        "PORT"
+      ],
+      "requirements": [
+        "network.port"
+      ],
+      "fieldAliases": [
+        "port",
+        "порт"
+      ]
+    },
+    {
+      "id": "network.database",
+      "name": "Название базы данных",
+      "kinds": [
+        "DB"
+      ],
+      "requirements": [
+        "network.database"
+      ],
+      "fieldAliases": [
+        "database",
+        "dbname",
+        "названиебд",
+        "базаданных"
+      ]
+    },
+    {
+      "id": "technical.session",
+      "name": "Идентификатор сессии",
+      "kinds": [
+        "SESSION"
+      ],
+      "requirements": [
+        "technical.session"
+      ],
+      "fieldAliases": [
+        "sessionid",
+        "идентификаторсессии"
+      ]
+    },
+    {
+      "id": "technical.device",
+      "name": "Идентификатор устройства / системы",
+      "kinds": [
+        "DEVICE"
+      ],
+      "requirements": [
+        "technical.device"
+      ],
+      "fieldAliases": [
+        "deviceid",
+        "systemid",
+        "идентификаторустройства",
+        "идентификаторсистемы",
+        "идентификаторсистем"
+      ]
+    },
+    {
+      "id": "technical.useragent",
+      "name": "User-Agent",
+      "kinds": [
+        "USERAGENT"
+      ],
+      "requirements": [
+        "technical.useragent"
+      ],
+      "fieldAliases": [
+        "useragent"
+      ]
+    },
+    {
+      "id": "authentication.cookie",
+      "name": "Cookie / Set-Cookie",
+      "kinds": [
+        "COOKIE"
+      ],
+      "requirements": [
+        "authentication.cookie"
+      ],
+      "fieldAliases": [
+        "cookie",
+        "setcookie",
+        "cookies"
+      ],
+      "protection": "irreversible"
+    },
+    {
+      "id": "payment.cvv",
+      "name": "CAV2 / CVC2 / CVV2 / CID",
+      "kinds": [
+        "CVV"
+      ],
+      "requirements": [
+        "payment.cvv"
+      ],
+      "fieldAliases": [
+        "cvv",
+        "cvv2",
+        "cvc",
+        "cvc2",
+        "cav2",
+        "cid"
+      ],
+      "protection": "irreversible"
+    },
+    {
+      "id": "payment.pin",
+      "name": "PIN / PIN-блок",
+      "kinds": [
+        "PIN"
+      ],
+      "requirements": [
+        "payment.pin"
+      ],
+      "fieldAliases": [
+        "pin",
+        "pinblock",
+        "пин",
+        "пинблок",
+        "pinблок"
+      ],
+      "protection": "irreversible"
+    },
+    {
+      "id": "payment.holder",
+      "name": "Имя держателя карты",
+      "kinds": [
+        "HOLDER"
+      ],
+      "requirements": [
+        "payment.holder"
+      ],
+      "fieldAliases": [
+        "cardholder",
+        "имядержателякарты",
+        "имядержателя",
+        "holdername",
+        "имявладельцакарты"
+      ],
+      "protection": "clear"
+    },
+    {
+      "id": "payment.expiry",
+      "name": "Срок действия карты",
+      "kinds": [
+        "EXPIRY"
+      ],
+      "requirements": [
+        "payment.expiry"
+      ],
+      "fieldAliases": [
+        "expiry",
+        "expirydate",
+        "cardexpiry",
+        "срокдействиякарты",
+        "датаистечениясрокадействиякарты",
+        "expirationdate",
+        "validthru"
+      ],
+      "protection": "clear"
+    },
+    {
+      "id": "payment.service",
+      "name": "Сервисный код карты",
+      "kinds": [
+        "SERVICE"
+      ],
+      "requirements": [
+        "payment.service"
+      ],
+      "fieldAliases": [
+        "servicecode",
+        "сервисныйкод"
+      ],
+      "protection": "clear"
+    },
+    {
+      "id": "payment.track",
+      "name": "Данные дорожки карты",
+      "kinds": [
+        "TRACK"
+      ],
+      "requirements": [
+        "payment.track"
+      ],
+      "fieldAliases": [
+        "track1",
+        "track2",
+        "magstripe",
+        "данныедорожки"
+      ],
+      "protection": "irreversible"
+    },
+    {
+      "id": "payment.keyword",
+      "name": "Кодовое слово карты",
+      "kinds": [
+        "KEYWORD"
+      ],
+      "requirements": [
+        "payment.keyword"
+      ],
+      "fieldAliases": [
+        "кодовоеслово",
+        "cardkeyword"
+      ],
+      "protection": "irreversible"
+    },
+    {
+      "id": "fragment.key",
+      "name": "Блок закрытого ключа",
+      "kinds": [
+        "BLOCKKEY"
+      ],
+      "requirements": [
+        "fragment.key"
+      ],
+      "fieldAliases": [],
+      "protection": "irreversible"
+    },
+    {
+      "id": "fragment.custom",
+      "name": "Конфиденциальный фрагмент пользователя",
+      "kinds": [
+        "BLOCKUSER"
+      ],
+      "requirements": [
+        "fragment.custom"
+      ],
+      "fieldAliases": [],
+      "protection": "irreversible"
+    },
+    {
+      "id": "fragment.hr",
+      "name": "Кадровый конфиденциальный фрагмент",
+      "kinds": [
+        "BLOCKHR"
+      ],
+      "requirements": [
+        "fragment.hr"
+      ],
+      "fieldAliases": [],
+      "protection": "irreversible"
+    },
+    {
+      "id": "fragment.banking",
+      "name": "Банковский конфиденциальный фрагмент",
+      "kinds": [
+        "BLOCKBANK"
+      ],
+      "requirements": [
+        "fragment.banking"
+      ],
+      "fieldAliases": [],
+      "protection": "irreversible"
+    },
+    {
+      "id": "fragment.legal",
+      "name": "Судебный конфиденциальный фрагмент",
+      "kinds": [
+        "BLOCKLEGAL"
+      ],
+      "requirements": [
+        "fragment.legal"
+      ],
+      "fieldAliases": [],
+      "protection": "irreversible"
+    },
+    {
+      "id": "fragment.technical",
+      "name": "Технический конфиденциальный фрагмент",
+      "kinds": [
+        "BLOCKTECH"
+      ],
+      "requirements": [
+        "fragment.technical"
+      ],
+      "fieldAliases": [],
+      "protection": "irreversible"
+    },
+    {
+      "id": "medical.health",
+      "name": "Медицинские сведения",
+      "kinds": [
+        "MEDICAL"
+      ],
+      "requirements": [
+        "medical.health"
+      ],
+      "fieldAliases": [
+        "диагноз",
+        "diagnosis",
+        "кодмкб",
+        "icdcode",
+        "группакрови",
+        "bloodtype"
+      ]
+    }
+  ],
+  "fieldHints": [
+    {
+      "categoryId": "birth.date",
+      "requirements": [
+        "birth.date"
+      ],
+      "aliases": [
+        "датарождения",
+        "датaрождения",
+        "деньрождения",
+        "birthdate",
+        "dateofbirth",
+        "dob",
+        "возраст",
+        "age"
+      ]
+    },
+    {
+      "categoryId": "address.personal",
+      "requirements": [
+        "address.personal"
+      ],
+      "aliases": [
+        "адрес",
+        "адреспроживания",
+        "адресрегистрации",
+        "месторождения",
+        "address",
+        "homeaddress",
+        "birthplace"
+      ]
+    },
+    {
+      "categoryId": "identity.passport.extra",
+      "requirements": [
+        "identity.passport.extra"
+      ],
+      "aliases": [
+        "кемвыдан",
+        "органвыдачи",
+        "кодподразделения",
+        "датавыдачи",
+        "issuedby",
+        "issuedate"
+      ]
+    },
+    {
+      "categoryId": "identity.insurance",
+      "requirements": [
+        "identity.insurance"
+      ],
+      "aliases": [
+        "полисомс",
+        "полисдмс",
+        "номерполиса",
+        "insurancepolicy",
+        "omspolicy",
+        "свидетельствозагс",
+        "реквизитысвидетельствазагс"
+      ]
+    },
+    {
+      "categoryId": "legal.proceedings",
+      "requirements": [
+        "legal.proceedings"
+      ],
+      "aliases": [
+        "номерисполнительногопроизводства",
+        "фссп",
+        "исполнительноепроизводство",
+        "судебноедело",
+        "courtcase",
+        "enforcementnumber"
+      ]
+    },
+    {
+      "categoryId": "personal.citizenship",
+      "requirements": [
+        "personal.citizenship"
+      ],
+      "aliases": [
+        "гражданство",
+        "citizenship"
+      ]
+    },
+    {
+      "categoryId": "personal.military",
+      "requirements": [
+        "personal.military"
+      ],
+      "aliases": [
+        "военныйбилет",
+        "воинскийучет",
+        "militaryid",
+        "сведенияовоинскомучете"
+      ]
+    },
+    {
+      "categoryId": "personal.income",
+      "requirements": [
+        "personal.income"
+      ],
+      "aliases": [
+        "зарплата",
+        "оклад",
+        "доход",
+        "salary",
+        "income"
+      ]
+    },
+    {
+      "categoryId": "personal.work",
+      "requirements": [
+        "personal.work"
+      ],
+      "aliases": [
+        "должность",
+        "профессия",
+        "местоработы",
+        "position",
+        "profession",
+        "employer"
+      ]
+    },
+    {
+      "categoryId": "personal.education",
+      "requirements": [
+        "personal.education"
+      ],
+      "aliases": [
+        "образование",
+        "ученаястепень",
+        "education",
+        "qualification"
+      ]
+    },
+    {
+      "categoryId": "payment.cvv",
+      "requirements": [
+        "payment.cvv"
+      ],
+      "aliases": [
+        "cvv",
+        "cvv2",
+        "cvc",
+        "cvc2",
+        "cav2",
+        "cid"
+      ]
+    },
+    {
+      "categoryId": "payment.pin",
+      "requirements": [
+        "payment.pin"
+      ],
+      "aliases": [
+        "pin",
+        "pinblock"
+      ]
+    },
+    {
+      "categoryId": "payment.expiry",
+      "requirements": [
+        "payment.expiry"
+      ],
+      "aliases": [
+        "срокдействиякарты",
+        "expiry",
+        "expirydate"
+      ]
+    },
+    {
+      "categoryId": "payment.holder",
+      "requirements": [
+        "payment.holder"
+      ],
+      "aliases": [
+        "cardholder",
+        "имядержателякарты"
+      ]
+    },
+    {
+      "categoryId": "payment.track",
+      "requirements": [
+        "payment.track"
+      ],
+      "aliases": [
+        "track1",
+        "track2"
+      ]
+    },
+    {
+      "categoryId": "payment.service",
+      "requirements": [
+        "payment.service"
+      ],
+      "aliases": [
+        "servicecode"
+      ]
+    },
+    {
+      "categoryId": "payment.keyword",
+      "requirements": [
+        "payment.keyword"
+      ],
+      "aliases": [
+        "кодовоеслово"
+      ]
+    },
+    {
+      "categoryId": "authentication.other",
+      "requirements": [
+        "authentication.other"
+      ],
+      "aliases": [
+        "cookie",
+        "setcookie",
+        "useragent",
+        "sessionid",
+        "deviceid",
+        "systemid"
+      ]
+    },
+    {
+      "categoryId": "organization.identifiers",
+      "requirements": [
+        "organization.identifiers"
+      ],
+      "aliases": [
+        "кпп",
+        "огрн",
+        "огрнип",
+        "окпо",
+        "lei",
+        "swift",
+        "ein",
+        "tin",
+        "ssn"
+      ]
+    },
+    {
+      "categoryId": "bank.operation",
+      "requirements": [
+        "bank.operation"
+      ],
+      "aliases": [
+        "суммакредита",
+        "процентнаяставка",
+        "суммаплатежа",
+        "loanamount",
+        "interestrate",
+        "paymentamount"
+      ]
+    }
+  ],
+  "methods": [
+    {
+      "id": "identifiers",
+      "name": "Введение идентификаторов",
+      "source": "LocalRedact",
+      "coverage": "partial",
+      "note": "Есть метки, режимы формы/длины и опционального первого символа. Восстановление выполняется по локальной зашифрованной карте. Стандартное форматосохраняющее шифрование и восстановление без карты не реализованы."
+    },
+    {
+      "id": "composition",
+      "name": "Изменение состава или семантики",
+      "source": "LocalRedact",
+      "coverage": "partial",
+      "note": "Константа, очистка, маски PDF; в отдельном табличном режиме удаление колонок и обобщение чисел, дат и префиксов. Произвольное семантическое преобразование текста не реализовано."
+    },
+    {
+      "id": "shuffling",
+      "name": "Перемешивание",
+      "source": "LocalRedact",
+      "coverage": "partial",
+      "note": "В отдельном табличном режиме: совместная случайная перестановка выбранного набора колонок. Равные наборы могут не измениться; метод сам по себе не гарантирует обезличивание."
+    },
+    {
+      "id": "decomposition",
+      "name": "Декомпозиция",
+      "source": "LocalRedact",
+      "coverage": "partial",
+      "note": "В отдельном табличном режиме: две обработанные части в разных папках со случайным общим ключом. Сборка возвращает только обработанные данные. Раздельные права доступа настраивает пользователь; криптографической аутентификации частей нет."
+    },
+    {
+      "id": "aggregation",
+      "name": "Преобразование и агрегация",
+      "source": "LocalRedact",
+      "coverage": "partial",
+      "note": "В отдельном табличном режиме: группировки, количество, сумма/среднее, исключение малых групп по выбранным k/l. Это оценка выбранных полей, не гарантия анонимности; дифференциальная приватность и защита от сравнения выгрузок не реализованы."
+    }
+  ],
+  "fieldRules": [
+    {
+      "kind": "DOB",
+      "aliases": [
+        "dob",
+        "dateofbirth",
+        "birthdate",
+        "датарождения",
+        "деньрождения",
+        "возраст",
+        "age",
+        "числомесяцгодрождения",
+        "годрождения",
+        "датарождениявозраст"
+      ],
+      "labelPattern": "(?:дата|день|год)\\s+рождения|date[ _-]?of[ _-]?birth|birth[ _-]?date|dob|возраст|age",
+      "mode": "date"
+    },
+    {
+      "kind": "ADDRESS",
+      "aliases": [
+        "address",
+        "homeaddress",
+        "legaladdress",
+        "адрес",
+        "адреспроживания",
+        "адресрегистрации",
+        "юридическийадрес",
+        "фактическийадрес",
+        "месторождения",
+        "birthplace",
+        "адресместажительства",
+        "адресместонахождения",
+        "адресрабочегоместа",
+        "адресместонахождениярабочихмест"
+      ],
+      "labelPattern": "(?:юридический|фактический|почтовый)\\s+адрес|адрес(?:\\s+(?:места\\s+(?:жительства|нахождения)|проживания|регистрации|местонахождения|рабочего\\s+места))?|место\\s+рождения|(?:home|legal)[ _-]?address|address|birth[ _-]?place",
+      "mode": "line"
+    },
+    {
+      "kind": "INSURANCE",
+      "aliases": [
+        "omspolicy",
+        "insurancepolicy",
+        "полисомс",
+        "полисдмс",
+        "номерполиса",
+        "свидетельствозагс",
+        "осагополис",
+        "номерполисаомс",
+        "номерполисадмс",
+        "номерполисаосаго"
+      ],
+      "labelPattern": "(?:номер\\s+)?полис(?:а)?(?:\\s+(?:омс|дмс|осаго|страхования))?|свидетельство\\s+загс|insurance[ _-]?policy|oms[ _-]?policy",
+      "mode": "atom"
+    },
+    {
+      "kind": "COURT",
+      "aliases": [
+        "enforcementnumber",
+        "courtcase",
+        "фссп",
+        "номерисполнительногопроизводства",
+        "исполнительноепроизводство",
+        "судебноедело",
+        "номерисполнительногопроизводствафссп"
+      ],
+      "labelPattern": "(?:номер\\s+)?исполнительн(?:ого|ое)\\s+производств[ао]|судебное\\s+дело|фссп|court[ _-]?case|enforcement[ _-]?number",
+      "mode": "atom"
+    },
+    {
+      "kind": "CITIZEN",
+      "aliases": [
+        "citizenship",
+        "гражданство"
+      ],
+      "labelPattern": "гражданство|citizenship",
+      "mode": "line"
+    },
+    {
+      "kind": "MILITARY",
+      "aliases": [
+        "militaryid",
+        "военныйбилет",
+        "воинскийучет"
+      ],
+      "labelPattern": "военный\\s+билет|military[ _-]?id",
+      "mode": "atom"
+    },
+    {
+      "kind": "INCOME",
+      "aliases": [
+        "salary",
+        "income",
+        "зарплата",
+        "оклад",
+        "доход"
+      ],
+      "labelPattern": "зарплата|заработная\\s+плата|оклад|доход|salary|income",
+      "mode": "line"
+    },
+    {
+      "kind": "JOB",
+      "aliases": [
+        "position",
+        "profession",
+        "employer",
+        "должность",
+        "профессия",
+        "местоработы"
+      ],
+      "labelPattern": "должность|профессия|место\\s+работы|position|profession|employer",
+      "mode": "line"
+    },
+    {
+      "kind": "EDUCATION",
+      "aliases": [
+        "education",
+        "qualification",
+        "образование",
+        "ученаястепень"
+      ],
+      "labelPattern": "образование|уч[её]ная\\s+степень|education|qualification",
+      "mode": "line"
+    },
+    {
+      "kind": "OGRN",
+      "aliases": [
+        "ogrn",
+        "ogrnip",
+        "огрн",
+        "огрнип"
+      ],
+      "labelPattern": "огрнип|огрн|ogrnip|ogrn",
+      "mode": "atom"
+    },
+    {
+      "kind": "KPP",
+      "aliases": [
+        "kpp",
+        "кпп"
+      ],
+      "labelPattern": "кпп|kpp",
+      "mode": "atom"
+    },
+    {
+      "kind": "OKPO",
+      "aliases": [
+        "okpo",
+        "окпо"
+      ],
+      "labelPattern": "окпо|okpo",
+      "mode": "atom"
+    },
+    {
+      "kind": "SWIFT",
+      "aliases": [
+        "swift",
+        "swiftbic",
+        "swiftcode"
+      ],
+      "labelPattern": "swift(?:[ _-]?(?:bic|code))?",
+      "mode": "atom"
+    },
+    {
+      "kind": "LEI",
+      "aliases": [
+        "lei"
+      ],
+      "labelPattern": "lei",
+      "mode": "atom"
+    },
+    {
+      "kind": "GIIN",
+      "aliases": [
+        "giin"
+      ],
+      "labelPattern": "giin",
+      "mode": "atom"
+    },
+    {
+      "kind": "TAXID",
+      "aliases": [
+        "ein",
+        "tin",
+        "ssn"
+      ],
+      "labelPattern": "ein|tin|ssn",
+      "mode": "atom"
+    },
+    {
+      "kind": "BIK",
+      "aliases": [
+        "bik",
+        "бик"
+      ],
+      "labelPattern": "бик|bik",
+      "mode": "atom"
+    },
+    {
+      "kind": "CONTRACT",
+      "aliases": [
+        "contractnumber",
+        "номердоговора"
+      ],
+      "labelPattern": "(?:номер\\s+)?договора?|contract[ _-]?(?:number|no)",
+      "mode": "atom"
+    },
+    {
+      "kind": "AMOUNT",
+      "aliases": [
+        "loanamount",
+        "paymentamount",
+        "суммакредита",
+        "суммаплатежа"
+      ],
+      "labelPattern": "сумма\\s+(?:кредита|платежа|операции)|loan[ _-]?amount|payment[ _-]?amount",
+      "mode": "line"
+    },
+    {
+      "kind": "RATE",
+      "aliases": [
+        "interestrate",
+        "процентнаяставка"
+      ],
+      "labelPattern": "процентная\\s+ставка|interest[ _-]?rate",
+      "mode": "line"
+    },
+    {
+      "kind": "HOST",
+      "aliases": [
+        "hostname",
+        "host",
+        "server"
+      ],
+      "labelPattern": "hostname|host|server|имя\\s+хоста|сервер",
+      "mode": "atom"
+    },
+    {
+      "kind": "PORT",
+      "aliases": [
+        "port",
+        "порт"
+      ],
+      "labelPattern": "port|порт",
+      "mode": "atom"
+    },
+    {
+      "kind": "DB",
+      "aliases": [
+        "database",
+        "dbname",
+        "названиебд",
+        "базаданных"
+      ],
+      "labelPattern": "database|db[ _-]?name|название\\s+бд|база\\s+данных",
+      "mode": "atom"
+    },
+    {
+      "kind": "SESSION",
+      "aliases": [
+        "sessionid",
+        "идентификаторсессии"
+      ],
+      "labelPattern": "session[ _-]?id|идентификатор\\s+сессии",
+      "mode": "atom"
+    },
+    {
+      "kind": "DEVICE",
+      "aliases": [
+        "deviceid",
+        "systemid",
+        "идентификаторустройства",
+        "идентификаторсистемы",
+        "идентификаторсистем"
+      ],
+      "labelPattern": "(?:device|system)[ _-]?id|идентификатор\\s+(?:устройства|системы)",
+      "mode": "atom"
+    },
+    {
+      "kind": "USERAGENT",
+      "aliases": [
+        "useragent"
+      ],
+      "labelPattern": "user[ _-]?agent",
+      "mode": "line"
+    },
+    {
+      "kind": "SECRET",
+      "aliases": [
+        "password",
+        "passwd",
+        "secret",
+        "pwd",
+        "пароль",
+        "секрет",
+        "authorization",
+        "proxyauthorization",
+        "privatekey",
+        "парольпользователя"
+      ],
+      "labelPattern": "password|passwd|pwd|secret|пароль|секрет|(?:proxy[ _-]?)?authorization|private[ _-]?key",
+      "mode": "atom"
+    },
+    {
+      "kind": "TOKEN",
+      "aliases": [
+        "token",
+        "accesstoken",
+        "refreshtoken",
+        "apikey",
+        "токен",
+        "ключapi",
+        "xapikey",
+        "xauthtoken",
+        "authtoken",
+        "apiaccesskey",
+        "bearertoken"
+      ],
+      "labelPattern": "(?:access|refresh)[ _-]?token|api[ _-]?key|token|токен|ключ\\s+api",
+      "mode": "atom"
+    },
+    {
+      "kind": "COOKIE",
+      "aliases": [
+        "cookie",
+        "setcookie",
+        "cookies"
+      ],
+      "labelPattern": "set[ _-]?cookie|cookies?",
+      "mode": "header"
+    },
+    {
+      "kind": "CVV",
+      "aliases": [
+        "cvv",
+        "cvv2",
+        "cvc",
+        "cvc2",
+        "cav2",
+        "cid"
+      ],
+      "labelPattern": "c[av]v2?|cvc2?|cav2|cid",
+      "mode": "atom"
+    },
+    {
+      "kind": "PIN",
+      "aliases": [
+        "pin",
+        "pinblock",
+        "пин",
+        "пинблок",
+        "pinблок"
+      ],
+      "labelPattern": "pin(?:[ _-]?(?:block|блок))?|пин(?:[ _-]?блок)?",
+      "mode": "atom"
+    },
+    {
+      "kind": "HOLDER",
+      "aliases": [
+        "cardholder",
+        "имядержателякарты",
+        "имядержателя",
+        "holdername",
+        "имявладельцакарты"
+      ],
+      "labelPattern": "имя\\s+(?:держателя|владельца)(?:\\s+карты)?|card[ _-]?holder|holder[ _-]?name",
+      "mode": "line"
+    },
+    {
+      "kind": "EXPIRY",
+      "aliases": [
+        "expiry",
+        "expirydate",
+        "cardexpiry",
+        "срокдействиякарты",
+        "датаистечениясрокадействиякарты",
+        "expirationdate",
+        "validthru"
+      ],
+      "labelPattern": "дата\\s+истечения\\s+срока\\s+действия\\s+карты|срок\\s+действия\\s+карты|card[ _-]?expiry|expiry(?:[ _-]?date)?|expiration[ _-]?date|valid[ _-]?thru",
+      "mode": "atom"
+    },
+    {
+      "kind": "SERVICE",
+      "aliases": [
+        "servicecode",
+        "сервисныйкод"
+      ],
+      "labelPattern": "service[ _-]?code|сервисный\\s+код",
+      "mode": "atom"
+    },
+    {
+      "kind": "TRACK",
+      "aliases": [
+        "track1",
+        "track2",
+        "magstripe",
+        "данныедорожки"
+      ],
+      "labelPattern": "track[ _-]?[12]|magstripe|данные\\s+дорожки",
+      "mode": "header"
+    },
+    {
+      "kind": "KEYWORD",
+      "aliases": [
+        "кодовоеслово",
+        "cardkeyword"
+      ],
+      "labelPattern": "кодовое\\s+слово|card[ _-]?keyword",
+      "mode": "line"
+    },
+    {
+      "kind": "MEDICAL",
+      "aliases": [
+        "диагноз",
+        "diagnosis",
+        "кодмкб",
+        "icdcode",
+        "группакрови",
+        "bloodtype"
+      ],
+      "labelPattern": "диагноз|diagnosis|код[ \\t]+мкб|icd[ _-]?code|группа[ \\t]+крови|blood[ _-]?type",
+      "mode": "line"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>LocalRedactCommunity</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.redact.community.macos</string>
+	<key>CFBundleName</key>
+	<string>LocalRedact Community</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>10002</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>CFBundleDisplayName</key>
+	<string>LocalRedact Community</string>
+	<key>CommunityVersion</key>
+	<string>1.0.0-rc.2</string>
+	<key>CFBundleIconFile</key>
+	<string>Community.icns</string>
+</dict>
+</plist>
